@@ -4,6 +4,9 @@ A consciously bloated Docker container that includes popular CLI AI agents/harne
 
 The Docker image is an Arch Linux environment. A `/workspace` directory is set up and should be used to mount the directory that the agents should have full access to.
 
+> [!NOTE]
+> This is a temporary solution until I figure out something with microVMs to allow agents to do Docker stuff safely, and as a side effect, with a stronger sandbox.
+
 ## Agents
 
 - Pi
